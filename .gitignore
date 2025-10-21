@@ -28,3 +28,11 @@ coverage
 *.sw?
 
 *.tsbuildinfo
+
+# Ignore environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+
